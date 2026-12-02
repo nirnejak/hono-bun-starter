@@ -40,7 +40,7 @@
   "dependencies": {
     "@hono/zod-validator": "^0.9.1",
     "@neondatabase/serverless": "^1.2.2",
-    "better-auth": "^1.7.28",
+    "better-auth": "^1.7.29",
     "date-fns": "^4.4.0",
     "drizzle-orm": "^0.45.4",
     "drizzle-zod": "^0.8.3",
@@ -52,8 +52,8 @@
     "drizzle-kit": "^0.31.11",
     "husky": "^9.1.7",
     "lint-staged": "^17.6.3",
-    "oxfmt": "^0.80.0",
-    "oxlint": "^1.95.0",
+    "oxfmt": "^0.81.0",
+    "oxlint": "^1.96.0",
     "typescript": "^7.0.2"
   },
   "lint-staged": {
